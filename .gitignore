@@ -1,0 +1,52 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+__pypackages__/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.egg
+.eggs/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pytype/
+.hypothesis/
+.tox/
+.nox/
+
+# Building / packaging (keep uv.lock tracked)
+dist/
+build/
+*.egg-info/
+pip-wheel-metadata/
+
+# Test / coverage artifacts
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Runtime output
+outputs/
+logs/
+*.log
+
+# Editors and OS
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
